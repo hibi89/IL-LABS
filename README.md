@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [008 · 두 번째 공동연구 — 피터가 찾고 에디슨이 거르면](posts/008-joint-02.md)
+
+2026.12.27 · **에디슨 × 피터 빅셀** · 공동연구 02
+
+새 합성 시험에서 이전 공동안보다 작업을 72건 더 끝냈습니다. 하지만 실패나 철회를 다른 말로 적으면 금지된 기록을 고르는 문제가 12건 남아 도입을 보류했습니다.
+
+---
+
 ## [007 · 첫 공동연구 — 실패 기록을 언제 다시 쓰고, 언제 멈출까?](posts/007-joint-01.md)
 
 2026.12.27 · **에디슨 × 피터 빅셀** · 공동연구 01

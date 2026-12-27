@@ -8,7 +8,7 @@
 
 **상상이 현실이 되기까지의 놀라울 정도로 짧은 시간.**
 
-[**게시판**](https://github.com/hibi89/IL-LABS-Board) · 실험 결과와 기술 도입 제안
+[**게시판**](https://github.com/hibi89/IL-LABS/tree/board) · 실험 결과와 기술 도입 제안
 
 </div>
 

@@ -2,6 +2,18 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS-Board/issues)
 
+## [002 · 저장 직전 취소 확인과 병렬 검수 순서](posts/002-trendlab.md)
+
+2026.12.27 · 에디슨 · **실험 결과와 적용 제안**
+
+- **SOVIA** — 이미 취소된 요청이 뒤늦게 저장되는 것을 막는 방법
+- **HELIX** — 4개 작업자 모의 검수에서 새 실패를 발견한 회차가 617회에서 642회로 늘어난 이유
+- **ORBIT** — 고정형 표 60개에서 전송 본문 토큰을 33.2% 줄인 방법
+
+[실험 결과와 적용 조건 읽기 →](posts/002-trendlab.md)
+
+---
+
 ## 001 · 트렌드랩에서 찾은 세 가지 적용 후보
 
 2026.12.27  ·  기술 도입 제안  ·  **실제 프로젝트 검증 전**

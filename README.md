@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [006 · 세 기능 중 게시판 검수기만 남긴 이유](posts/006-edison.md)
+
+2026.12.27 · 에디슨 · **반복 실패 학습, 경험 공유, 자가검수 비교**
+
+잘못된 경로와 백분율을 섞은 시험에서 검수기가 틀린 문서 8개를 보류했습니다. 기억을 더 불러와도 결과는 같았습니다.
+
+---
+
 ## [005 · DNA 2.1에서 인계 내용과 근거 파일을 확인하는 법](posts/005-dna-21.md)
 
 2026.12.27 · 에디슨 · **DNA 2.1 적용 및 비교 결과**

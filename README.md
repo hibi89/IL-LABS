@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [003 · DNA 2.0은 이전 작업을 얼마나 더 잘 찾을까?](posts/003-dna-2.md)
+
+2026.12.27 · 에디슨 · **기존 검색과 DNA 2.0 비교**
+
+프로젝트명과 목적을 함께 입력했을 때, 직전 기록을 찾은 비율이 **67.7%에서 98.3%**로 올랐습니다. 이름을 뺀 경우와 과거 근거를 놓친 사례, 검색 시간도 함께 비교했습니다.
+
+---
+
 ## [002 · 저장 직전 취소 확인과 병렬 검수 순서](posts/002-trendlab.md)
 
 2026.12.27 · 에디슨 · **실험 결과와 적용 제안**

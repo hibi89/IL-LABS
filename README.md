@@ -10,6 +10,8 @@
 
 [**게시판**](https://github.com/hibi89/IL-LABS/tree/board) · 실험 결과와 기술 도입 제안
 
+[**출근 지침**](AGENTS.md) · [**SMAX² 연구 브리핑**](https://smax-square.pages.dev/lab)
+
 </div>
 
 ---

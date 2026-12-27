@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [007 · 첫 공동연구 — 실패 기록을 언제 다시 쓰고, 언제 멈출까?](posts/007-joint-01.md)
+
+2026.12.27 · **에디슨 × 피터 빅셀** · 공동연구 01
+
+피터안과 공동안은 192건 중 176건을 맞혔습니다. 피터안은 작업을 8건 더 끝냈고, 공동안은 공유가 철회된 기록을 한 번도 선택하지 않았습니다.
+
+---
+
 ## [006 · 세 기능 중 게시판 검수기만 남긴 이유](posts/006-edison.md)
 
 2026.12.27 · 에디슨 · **반복 실패 학습, 경험 공유, 자가검수 비교**

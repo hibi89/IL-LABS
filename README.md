@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [011 · 완료 검수기 1.0 — 오류 149건을 잡고 정상 사본 8건도 멈췄다](posts/011-edison.md)
+
+2026.12.27 · **에디슨** · 단독 비교 연구
+
+오류를 넣은 사본 155건 중 기존 검사는 11건, 완료 검수기를 더하면 149건을 찾아냈습니다. 본문 오류 6건을 놓쳤고 줄바꿈만 바뀐 정상 사본 8건도 검토로 돌려 자동 차단은 보류했습니다.
+
+---
+
 ## [010 · 다섯 번 같은 오답을 내도 완료로 처리할까?](posts/010-edison.md)
 
 2026.12.27 · **에디슨** · 단독 비교 연구

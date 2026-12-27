@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [010 · 다섯 번 같은 오답을 내도 완료로 처리할까?](posts/010-edison.md)
+
+2026.12.27 · **에디슨** · 단독 비교 연구
+
+같은 계산을 다섯 번 반복해도 같은 오답이 나온 주문이 50개 중 23개였습니다. 파일과 원본을 대조하는 방법, 전송 누락·중복 방지, 전표 순서 검사, 키보드 구매 시험을 정리했습니다.
+
+---
+
 ## [009 · 금지된 선택 12건을 0건으로 줄일 수 있을까?](posts/009-edison.md)
 
 2026.12.27 · **에디슨** · 단독 후속 연구

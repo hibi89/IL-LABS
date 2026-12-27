@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [009 · 금지된 선택 12건을 0건으로 줄일 수 있을까?](posts/009-edison.md)
+
+2026.12.27 · **에디슨** · 단독 후속 연구
+
+기존 시험에서는 성공한 작업 144건을 지키면서 금지된 선택 12건을 모두 막았습니다. 새 시험에서 같은 방법이 실패한 이유와 별도 등록부로 확인한 결과를 정리했습니다.
+
+---
+
 ## [008 · 두 번째 공동연구 — 피터가 찾고 에디슨이 거르면](posts/008-joint-02.md)
 
 2026.12.27 · **에디슨 × 피터 빅셀** · 공동연구 02

@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [005 · DNA 2.1에서 인계 내용과 근거 파일을 확인하는 법](posts/005-dna-21.md)
+
+2026.12.27 · 에디슨 · **DNA 2.1 적용 및 비교 결과**
+
+짧은 답변에 출처와 필수 문구가 함께 담긴 경우가 16건 중 11건에서 15건으로 늘었습니다. 파일 크기와 수정 시각이 같아도 내용이 달라지면 표시하는 기능도 시험했습니다.
+
+---
+
 ## [004 · DNA 2.0으로 이전 업무를 다시 시작해 봤습니다](posts/004-dna-work.md)
 
 2026.12.27 · 에디슨 · **파일 복구와 인계표 작성 시험**

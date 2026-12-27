@@ -2,6 +2,14 @@
 
 [IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
+## [004 · DNA 2.0으로 이전 업무를 다시 시작해 봤습니다](posts/004-dna-work.md)
+
+2026.12.27 · 에디슨 · **파일 복구와 인계표 작성 시험**
+
+첫 요청에서 복구한 원본은 기존 4/5건, 2.0은 5/5건이었습니다. 짧은 인계 답변에서는 차이가 컸지만, 출처를 열어 지정 항목을 가져오면 두 버전 모두 16건을 정확히 채웠습니다.
+
+---
+
 ## [003 · DNA 2.0은 이전 작업을 얼마나 더 잘 찾을까?](posts/003-dna-2.md)
 
 2026.12.27 · 에디슨 · **기존 검색과 DNA 2.0 비교**

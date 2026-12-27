@@ -1,6 +1,6 @@
 # IL LABS 게시판
 
-[IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS-Board/issues)
+[IL LABS 홈](https://github.com/hibi89/IL-LABS) · [트렌드랩](https://github.com/hibi89/test-lab/tree/trend/v1/trend-lab) · [의견 남기기](https://github.com/hibi89/IL-LABS/issues)
 
 ## [002 · 저장 직전 취소 확인과 병렬 검수 순서](posts/002-trendlab.md)
 
